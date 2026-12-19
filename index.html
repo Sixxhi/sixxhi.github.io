@@ -235,7 +235,7 @@
         <div class="meta-list">
           <div><b>School</b> UC Irvine, B.S. Computer Science</div>
           <div><b>Focus</b> Intelligent Systems · Statistics minor</div>
-          <div><b>GPA</b> 3.663 · Dean's Honor List ×4</div>
+          <div><b>GPA</b> 3.70 · Dean's Honor List ×5</div>
           <div><b>Graduating</b> December 2027</div>
         </div>
       </aside>
@@ -244,7 +244,7 @@
     <div class="stats">
       <div class="stat"><div class="n">100%</div><div class="l">injected high-risk scenarios detected in testing (GlassBoxAI)</div></div>
       <div class="stat"><div class="n">44</div><div class="l">automated tests across poisoning and staleness scenarios (IMMUNE)</div></div>
-      <div class="stat"><div class="n">300+</div><div class="l">labeled integrity violations used to cut false positives (hyrAI)</div></div>
+      <div class="stat"><div class="n">300+</div><div class="l">labeled integrity violations used to cut false positives (hyrAI project)</div></div>
       <div class="stat"><div class="n">~91%</div><div class="l">accuracy on 10,000+ articles (NLP research)</div></div>
       <div class="stat"><div class="n">30+</div><div class="l">students supported as an ICS 31 Learning Assistant</div></div>
     </div>
@@ -264,8 +264,8 @@
           <h3>IMMUNE: Deterministic Memory Integrity for AI Agents</h3>
           <div class="sub">UC Berkeley AI Hackathon 2026 · Jun 2026</div>
           <ul>
-            <li>With my team, built a system addressing <b>OWASP ASI06 memory poisoning</b> that proves which stored memory caused an agent's wrong answer through <b>counterfactual replay and ddmin delta debugging</b>, with no LLM judge in the attribution loop.</li>
-            <li>Enforced quarantine at the <b>Redis KNN vector index level</b> (RediSearch FLAT, cosine), so poisoned memories cannot be retrieved again. Used adaptive group testing and ddmin to find the <b>minimal guilty memory set</b>.</li>
+            <li>With my team, built a system addressing <b>OWASP ASI06 memory poisoning</b> that identifies which stored memory caused an agent's wrong answer through <b>counterfactual replay and ddmin delta debugging</b>, with no LLM judge in the attribution loop.</li>
+            <li>Enforced quarantine at the <b>Redis KNN vector index level</b> (RediSearch FLAT, cosine), so poisoned memories cannot be retrieved again. Used adaptive group testing and ddmin to find the <b>minimal set of compromised memories</b>.</li>
             <li>Integrated <b>Arize Phoenix and OpenTelemetry</b> for full trace visibility, Sentry for incident reporting and a LangGraph BaseStore adapter for agent memory. Validated with 44 tests.</li>
           </ul>
           <div class="chips"><span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Redis RediSearch</span><span class="chip">Claude Haiku 4.5</span><span class="chip">Arize Phoenix</span><span class="chip">OpenTelemetry</span><span class="chip">Sentry</span></div>
@@ -291,6 +291,17 @@
           <li>Caught a critical <b>Bedrock API parsing bug</b>: the code assumed flat JSON while Bedrock nests output inside a content array. Found it by testing Lambda functions against live endpoints before the demo.</li>
         </ul>
         <div class="chips"><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Python</span><span class="chip">Three.js</span><span class="chip">Figma</span></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="tag">AI Evaluation</span></div>
+        <h3>AI Interview Integrity Project</h3>
+        <div class="sub">hyrAI / SkillJourney · Aug – Sep 2026</div>
+        <ul>
+          <li>Built a labeled dataset of <b>300+ flagged integrity violations</b> and used it to reduce false-positive flags on an AI voice and video interview platform.</li>
+          <li>Ran <b>precision-recall analysis</b> and threshold tuning to raise detection accuracy while preserving recall on real violations.</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Precision-Recall</span><span class="chip">Threshold Tuning</span><span class="chip">Data Labeling</span></div>
       </article>
 
       <article class="card">
@@ -336,7 +347,7 @@
         <div class="chips"><span class="chip">Vertex AI</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">Depop API</span></div>
       </article>
 
-      <article class="card">
+      <article class="card feature-wide">
         <div class="card-top"><span class="tag">More builds</span></div>
         <h3>Additional Technical Projects</h3>
         <div class="sub">Personal and UC Irvine</div>
@@ -357,17 +368,6 @@
     <div class="sec-head"><div><div class="eyebrow">Where I've worked</div><h2>Experience</h2></div></div>
     <div class="timeline">
       <div class="exp">
-        <div class="when">Aug – Sep 2026</div>
-        <div>
-          <h3>AI Software Engineer</h3>
-          <div class="org">hyrAI / SkillJourney · Remote</div>
-          <ul>
-            <li>Built a labeled dataset of <b>300+ flagged integrity violations</b> and used it to debug and reduce false-positive flags on an AI voice and video interview platform.</li>
-            <li>Ran <b>precision-recall analysis</b> and threshold tuning to raise detection accuracy while preserving recall on real violations.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp">
         <div class="when">Apr – Jun 2026</div>
         <div>
           <h3>Undergraduate Research Assistant</h3>
@@ -376,16 +376,6 @@
             <li>Developed <b>AI-agent reasoning workflows</b> on ITAC assessment data and built <b>backend pipelines</b> for agent evaluation, observability and simulation feedback.</li>
             <li>Built VR simulations in SimInsights HyperSkill for building energy assessments and data center cooling efficiency, with end-to-end scenario flows covering mechanical equipment, sensor systems and operational procedures.</li>
             <li>Grounded agent feedback in ASHRAE guidelines, California building codes and ISO standards.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp">
-        <div class="when">Aug 2025</div>
-        <div>
-          <h3>Summer Programming Intern, C, C++ and Java</h3>
-          <div class="org">dg8ly, The School of Digital Mastery · Remote</div>
-          <ul>
-            <li>Built <b>Student Records, Bank Management and Library Management</b> systems in C/C++ and Java, applying OOP, file handling and modular design.</li>
           </ul>
         </div>
       </div>
@@ -445,10 +435,9 @@
         <h3>University of California, Irvine</h3>
         <div class="sub">B.S. Computer Science, Intelligent Systems · Minor in Statistics · Sep 2024 to Dec 2027</div>
         <div class="kv">
-          <div><b>GPA:</b> 3.663 / 4.0</div>
-          <div><b>Dean's Honor List:</b> Fall 2024, Winter 2025, Winter 2026, Spring 2026</div>
-          <div><b>Coursework:</b> Artificial Intelligence (A), Information Retrieval (A+), Design & Analysis of Algorithms, Data Structures (A-), Systems Programming C/C++, Linear Algebra (A+), Discrete Math (A), Statistics (A-)</div>
-          <div><b>Current:</b> Data Management, Probability in CS, Machine Learning and Data Mining</div>
+          <div><b>GPA:</b> 3.70 / 4.0</div>
+          <div><b>Dean's Honor List:</b> Fall 2024, Winter 2025, Winter 2026, Spring 2026, Fall 2026</div>
+          <div><b>Coursework:</b> Machine Learning & Data Mining (A), Artificial Intelligence (A), Information Retrieval (A+), Probability in CS (A+), Data Management (A), Data Structures (A-), Linear Algebra (A+), Discrete Math (A), Statistics (A-), Design & Analysis of Algorithms, Systems Programming C/C++</div>
         </div>
       </div>
       <div class="panel">
@@ -472,7 +461,7 @@
     <div class="two">
       <div class="panel">
         <div class="skill-group"><div class="label">Languages</div><div class="chips" style="margin-top:0"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">HTML/CSS</span><span class="chip">R</span></div></div>
-        <div class="skill-group"><div class="label">Concepts</div><div class="chips" style="margin-top:0"><span class="chip">OOP</span><span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">REST API Design</span><span class="chip">Testing</span></div></div>
+        <div class="skill-group"><div class="label">Concepts</div><div class="chips" style="margin-top:0"><span class="chip">OOP</span><span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Data Modeling</span><span class="chip">SDLC</span><span class="chip">REST API Design</span><span class="chip">Testing</span><span class="chip">Documentation</span></div></div>
         <div class="skill-group"><div class="label">AI / ML</div><div class="chips" style="margin-top:0"><span class="chip">LLMs</span><span class="chip">AI Agents</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Vector Search</span><span class="chip">NLP</span><span class="chip">scikit-learn</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">OpenCV</span><span class="chip">TF-IDF</span><span class="chip">Cross-Validation</span><span class="chip">Precision-Recall</span><span class="chip">Redis RediSearch</span><span class="chip">Arize Phoenix</span></div></div>
         <div class="skill-group"><div class="label">Backend & Data</div><div class="chips" style="margin-top:0"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">SQLite</span><span class="chip">Redis</span><span class="chip">Firebase</span></div></div>
         <div class="skill-group"><div class="label">Cloud & DevOps</div><div class="chips" style="margin-top:0"><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Claude API</span><span class="chip">Vertex AI</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">OpenTelemetry</span><span class="chip">IBM Watson Studio</span><span class="chip">Sentry</span><span class="chip">Git</span><span class="chip">GoogleTest</span><span class="chip">CMake</span><span class="chip">Three.js</span><span class="chip">Figma</span><span class="chip">Cursor</span><span class="chip">GitHub Copilot</span></div></div>
@@ -485,13 +474,14 @@
           <li><b>AI Prompting for Everyone</b> · DeepLearning.AI <span class="d">Jul 2026</span></li>
           <li><b>Node.js Certification</b> · Scaler Topics. 58 modules: Express.js, async JS, MongoDB/Mongoose, REST APIs with full CRUD. <span class="d">May 2026</span></li>
           <li><b>Mastering Generative AI for Software Development</b> · IBM edX. AI-assisted SDLC, applied in CodeCraftHub. <span class="d">Mar 2026</span></li>
+          <li><b>C, C++ and Java Programming</b> · dg8ly, The School of Digital Mastery. 28-hour course. <span class="d">Aug 2025</span></li>
           <li><b>Harvard CS50x</b> · HarvardX, verified. C, Python, SQL, JavaScript. <span class="d">Jul 2025</span></li>
           <li><b>UX Design Fundamentals</b> and <b>OOP in Java</b> · Georgia Tech, both verified</li>
         </ul>
         <h3 style="margin-top:22px;">Honors</h3>
         <div class="honors" style="margin-top:10px;">
           <span class="honor top">🏆 Winner, AI Safety Track · AWS Cloud Hacks 2026</span>
-          <span class="honor">Dean's Honor List ×4</span>
+          <span class="honor">Dean's Honor List ×5</span>
           <span class="honor">UC Berkeley AI Hackathon 2026 · Built IMMUNE</span>
           <span class="honor">Certificate of Merit · 17th Sheikh Zayed Memorial Education Award</span>
           <span class="honor">Mathematics Perfect Score · CBSE UAE Sahodaya</span>
