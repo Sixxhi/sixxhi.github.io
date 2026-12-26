@@ -91,7 +91,7 @@
   .meta-list b { color: var(--ink); font-weight: 600; min-width: 92px; }
 
   /* STATS */
-  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 40px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; }
   .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
   .stat { border-top: 3px solid var(--gold); }
   .stat .n { font-family: 'Fraunces', serif; font-size: 26px; color: var(--navy); font-weight: 700; line-height: 1.1; }
@@ -207,7 +207,7 @@
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-right">
-      <a class="btn sm primary" href="Siddhi_Prajapati_Resume_2027_FINAL.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn sm primary" href="Siddhi_Prajapati_Resume_2027.pdf" target="_blank" rel="noopener">Resume</a>
       <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">☾</button>
     </div>
   </div>
@@ -220,9 +220,9 @@
         <span class="pill"><span class="dot"></span>Open to Summer 2027 internships (CPT) · Full-time from Jan 2028 (OPT)</span>
         <h1>Siddhi Prajapati</h1>
         <div class="role">Software Engineer · AI Systems · Machine Learning · Backend · <span style="white-space:nowrap">Full-Stack</span></div>
-        <p class="lede">CS senior at UC Irvine building AI agent systems that are reliable, observable and testable, from agent memory integrity to real-time safety monitoring and production backend services.</p>
+        <p class="lede">CS senior at UC Irvine building AI agent systems that are reliable, observable and testable. Recently I built AgentTrace, which replays AI agent failures offline, and PromptShield, a PyTorch prompt-injection classifier.</p>
         <div class="cta">
-          <a class="btn primary" href="Siddhi_Prajapati_Resume_2027_FINAL.pdf" target="_blank" rel="noopener">↓ Download Resume</a>
+          <a class="btn primary" href="Siddhi_Prajapati_Resume_2027.pdf" target="_blank" rel="noopener">↓ Download Resume</a>
           <a class="btn" href="https://github.com/Sixxhi" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://www.linkedin.com/in/siddhi-prajapati-127483268/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="mailto:siddhi2277@gmail.com">Email</a>
@@ -231,22 +231,23 @@
       <aside class="award-card">
         <div class="k">🏆 Winner · AI Safety Track</div>
         <h3>AWS Cloud Hacks 2026</h3>
-        <p>GlassBoxAI, a real-time AI agent observability platform. I owned the AWS Lambda and Amazon Bedrock backend and the Three.js frontend.</p>
+        <p>GlassBoxAI, a real-time AI agent observability platform built by a team of four. I built the Next.js and Three.js dashboard and caught a Bedrock parsing bug before the demo.</p>
         <div class="meta-list">
           <div><b>School</b> UC Irvine, B.S. Computer Science</div>
           <div><b>Focus</b> Intelligent Systems · Statistics minor</div>
           <div><b>GPA</b> 3.70 · Dean's Honor List ×5</div>
-          <div><b>Graduating</b> December 2027</div>
+          <div><b>Graduating</b> Expected December 2027</div>
         </div>
       </aside>
     </div>
 
     <div class="stats">
-      <div class="stat"><div class="n">100%</div><div class="l">injected high-risk scenarios detected in testing (GlassBoxAI)</div></div>
+      <div class="stat"><div class="n">0.966</div><div class="l">held-out F1 with fine-tuned DistilBERT vs 0.835 baseline (PromptShield)</div></div>
+      <div class="stat"><div class="n">61</div><div class="l">automated tests at 89% coverage, CI on Python 3.10 to 3.14 (AgentTrace)</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">injected high-risk scenarios detected in testing (GlassBoxAI, team)</div></div>
       <div class="stat"><div class="n">44</div><div class="l">automated tests across poisoning and staleness scenarios (IMMUNE)</div></div>
-      <div class="stat"><div class="n">300+</div><div class="l">labeled integrity violations used to cut false positives (hyrAI project)</div></div>
+      <div class="stat"><div class="n">300+</div><div class="l">labeled integrity violations analyzed for false flags (hyrAI project)</div></div>
       <div class="stat"><div class="n">~91%</div><div class="l">accuracy on 10,000+ articles (NLP research)</div></div>
-      <div class="stat"><div class="n">30+</div><div class="l">students supported as an ICS 31 Learning Assistant</div></div>
     </div>
   </div>
 </header>
@@ -257,6 +258,48 @@
       <div><div class="eyebrow">Selected work</div><h2>Projects</h2></div>
     </div>
     <div class="projects">
+
+      <article class="card feature">
+        <div>
+          <div class="card-top"><span class="tag">Developer Tools · Agents</span><span class="tag gold">v0.1.0</span></div>
+          <h3>AgentTrace: Record, Replay and Debug AI Agents</h3>
+          <div class="sub">Personal project · Dec 2026</div>
+          <ul>
+            <li>Built a Python toolkit that records AI agent model and tool calls into <b>versioned JSON traces</b> and replays failures offline with <b>zero live calls</b>.</li>
+            <li>Designed replay to <b>fail closed</b>: if a recorded step or input does not match, replay stops instead of quietly calling the live model.</li>
+            <li>Added <b>CI regression checks</b> that caught 2/2 seeded regressions, plus LangGraph record and replay, OpenTelemetry span export, pytest fixtures and delta-debugging root-cause search.</li>
+          </ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">OpenTelemetry</span><span class="chip">pytest</span><span class="chip">GitHub Actions</span></div>
+          <div class="links">
+            <a href="https://github.com/Sixxhi/AgentTrace" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="callout"><div class="k">Design choice</div><p>Replaying a trace proves you can reproduce a failure. It does not prove a changed agent is correct, so regression checks run fresh, controlled executions against a behavior contract.</p></div>
+          <div class="callout"><div class="k">Validation</div><div class="big">61</div><p>tests at 89% coverage, CI on Python 3.10 to 3.14.</p></div>
+        </div>
+      </article>
+
+      <article class="card feature">
+        <div>
+          <div class="card-top"><span class="tag">Machine Learning · AI Safety</span><span class="tag gold">v0.1.0</span></div>
+          <h3>PromptShield: Prompt-Injection Classifier</h3>
+          <div class="sub">Personal project · Dec 2026</div>
+          <ul>
+            <li>Compared three models on one pinned dataset: a TF-IDF baseline, a <b>PyTorch EmbeddingBag model trained from scratch</b> and a <b>fine-tuned multilingual DistilBERT</b>.</li>
+            <li>Used leakage-safe splits, chose thresholds on <b>validation data only</b> and scored the test set once.</li>
+            <li>Built a local dashboard and CLI, with separate rule-based review checks kept out of the model metrics. A portfolio prototype, not a production security control.</li>
+          </ul>
+          <div class="chips"><span class="chip">PyTorch</span><span class="chip">DistilBERT</span><span class="chip">scikit-learn</span><span class="chip">pytest</span></div>
+          <div class="links">
+            <a href="https://github.com/Sixxhi/PromptShield" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+        <div>
+          <div class="callout"><div class="k">Held-out test F1</div><div class="big">0.966</div><p>with DistilBERT, compared with 0.835 for the TF-IDF baseline on the same test split.</p></div>
+          <div class="callout"><div class="k">Honest limits</div><p>The test set has 116 rows, so small gaps may be noise, and scores are not calibrated probabilities.</p></div>
+        </div>
+      </article>
 
       <article class="card feature">
         <div>
@@ -271,7 +314,7 @@
           <div class="chips"><span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Redis RediSearch</span><span class="chip">Claude Haiku 4.5</span><span class="chip">Arize Phoenix</span><span class="chip">OpenTelemetry</span><span class="chip">Sentry</span></div>
           <div class="links">
             <a href="https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2" target="_blank" rel="noopener">Write-up ↗</a>
-            <a href="https://github.com/Sixxhi/AI-Hackathon-20206" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://github.com/Sixxhi/IMMUNE-AI-Hackathon-2026" target="_blank" rel="noopener">GitHub ↗</a>
             <a href="https://devpost.com/software/immunify-dnv043" target="_blank" rel="noopener">Devpost ↗</a>
           </div>
         </div>
@@ -286,11 +329,14 @@
         <h3>GlassBoxAI: AI Agent Safety Observability</h3>
         <div class="sub">AWS Cloud Hacks 2026 · Team of four · Apr 2026</div>
         <ul>
-          <li>Real-time platform for a Smart Stadium Simulator, monitoring agent reasoning traces, safety scores and tool-call sequences, built in <b>24 hours</b>. Detected <b>100% of injected high-risk scenarios in testing</b> with zero false negatives.</li>
-          <li>Owned the <b>backend</b> (AWS Lambda, Bedrock pipelines, safety scoring) and the <b>frontend</b> (Three.js globe and stadium UI, dark-mode Figma design).</li>
+          <li>Real-time platform for a Smart Stadium Simulator, monitoring agent reasoning traces, safety scores and tool-call sequences, built in <b>24 hours</b>. The team detected <b>100% of injected high-risk scenarios in testing</b> with zero false negatives.</li>
+          <li>Built the <b>Next.js and Three.js globe and stadium audit dashboard</b> with a dark-mode Figma design. Teammates built the AWS Lambda backend, Bedrock pipelines and safety scoring.</li>
           <li>Caught a critical <b>Bedrock API parsing bug</b>: the code assumed flat JSON while Bedrock nests output inside a content array. Found it by testing Lambda functions against live endpoints before the demo.</li>
         </ul>
-        <div class="chips"><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Python</span><span class="chip">Three.js</span><span class="chip">Figma</span></div>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Three.js</span><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Figma</span></div>
+        <div class="links">
+          <a href="https://github.com/Sixxhi/GlassBox-AI-AWS-Cloud-Hacks-2026" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
       </article>
 
       <article class="card">
@@ -298,10 +344,10 @@
         <h3>AI Interview Integrity Project</h3>
         <div class="sub">hyrAI / SkillJourney · Aug – Sep 2026</div>
         <ul>
-          <li>Built a labeled dataset of <b>300+ flagged integrity violations</b> and used it to reduce false-positive flags on an AI voice and video interview platform.</li>
-          <li>Ran <b>precision-recall analysis</b> and threshold tuning to raise detection accuracy while preserving recall on real violations.</li>
+          <li>Built a labeled dataset of <b>300+ flagged integrity violations</b> and measured <b>precision, recall and false-positive rate</b> for each violation type on an AI voice and video interview platform.</li>
+          <li>Ran threshold experiments with <b>precision-recall curves</b> and recommended settings to reduce false flags while still catching real violations, including a case where reading the question aloud was flagged as a second voice.</li>
         </ul>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Precision-Recall</span><span class="chip">Threshold Tuning</span><span class="chip">Data Labeling</span></div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Jupyter</span><span class="chip">Precision-Recall</span><span class="chip">Threshold Tuning</span><span class="chip">Data Labeling</span></div>
       </article>
 
       <article class="card">
@@ -433,7 +479,7 @@
     <div class="two">
       <div class="panel">
         <h3>University of California, Irvine</h3>
-        <div class="sub">B.S. Computer Science, Intelligent Systems · Minor in Statistics · Sep 2024 to Dec 2027</div>
+        <div class="sub">B.S. Computer Science, Intelligent Systems · Minor in Statistics · Sep 2024 to Expected Dec 2027</div>
         <div class="kv">
           <div><b>GPA:</b> 3.70 / 4.0</div>
           <div><b>Dean's Honor List:</b> Fall 2024, Winter 2025, Winter 2026, Spring 2026, Fall 2026</div>
@@ -462,9 +508,9 @@
       <div class="panel">
         <div class="skill-group"><div class="label">Languages</div><div class="chips" style="margin-top:0"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">HTML/CSS</span><span class="chip">R</span></div></div>
         <div class="skill-group"><div class="label">Concepts</div><div class="chips" style="margin-top:0"><span class="chip">OOP</span><span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Data Modeling</span><span class="chip">SDLC</span><span class="chip">REST API Design</span><span class="chip">Testing</span><span class="chip">Documentation</span></div></div>
-        <div class="skill-group"><div class="label">AI / ML</div><div class="chips" style="margin-top:0"><span class="chip">LLMs</span><span class="chip">AI Agents</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Vector Search</span><span class="chip">NLP</span><span class="chip">scikit-learn</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">OpenCV</span><span class="chip">TF-IDF</span><span class="chip">Cross-Validation</span><span class="chip">Precision-Recall</span><span class="chip">Redis RediSearch</span><span class="chip">Arize Phoenix</span></div></div>
-        <div class="skill-group"><div class="label">Backend & Data</div><div class="chips" style="margin-top:0"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">SQLite</span><span class="chip">Redis</span><span class="chip">Firebase</span></div></div>
-        <div class="skill-group"><div class="label">Cloud & DevOps</div><div class="chips" style="margin-top:0"><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Claude API</span><span class="chip">Vertex AI</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">OpenTelemetry</span><span class="chip">IBM Watson Studio</span><span class="chip">Sentry</span><span class="chip">Git</span><span class="chip">GoogleTest</span><span class="chip">CMake</span><span class="chip">Three.js</span><span class="chip">Figma</span><span class="chip">Cursor</span><span class="chip">GitHub Copilot</span></div></div>
+        <div class="skill-group"><div class="label">AI / ML</div><div class="chips" style="margin-top:0"><span class="chip">PyTorch</span><span class="chip">DistilBERT</span><span class="chip">LLMs</span><span class="chip">AI Agents</span><span class="chip">LangGraph</span><span class="chip">FastMCP</span><span class="chip">Vector Search</span><span class="chip">NLP</span><span class="chip">scikit-learn</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">OpenCV</span><span class="chip">TF-IDF</span><span class="chip">Cross-Validation</span><span class="chip">Precision-Recall</span><span class="chip">Redis RediSearch</span><span class="chip">Arize Phoenix</span></div></div>
+        <div class="skill-group"><div class="label">Backend & Data</div><div class="chips" style="margin-top:0"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">SQLite</span><span class="chip">Redis</span><span class="chip">Firebase</span></div></div>
+        <div class="skill-group"><div class="label">Cloud & DevOps</div><div class="chips" style="margin-top:0"><span class="chip">AWS Lambda</span><span class="chip">Amazon Bedrock</span><span class="chip">Claude API</span><span class="chip">Vertex AI</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">OpenTelemetry</span><span class="chip">IBM Watson Studio</span><span class="chip">Sentry</span><span class="chip">Git</span><span class="chip">pytest</span><span class="chip">GoogleTest</span><span class="chip">CMake</span><span class="chip">Three.js</span><span class="chip">Figma</span><span class="chip">Cursor</span><span class="chip">GitHub Copilot</span></div></div>
         <div class="skill-group"><div class="label">Familiarity</div><div class="chips" style="margin-top:0"><span class="chip">GitLab CI/CD</span><span class="chip">Jenkins</span><span class="chip">Snyk</span><span class="chip">Dynatrace</span></div></div>
       </div>
       <div class="panel">
@@ -501,7 +547,7 @@
         <h2>Open to Summer 2027 internships and full-time roles from January 2028.</h2>
         <p>Software engineering, AI/ML and backend roles. Based in Irvine, CA, and happy to relocate.</p>
         <div class="cta">
-          <a class="btn" href="Siddhi_Prajapati_Resume_2027_FINAL.pdf" target="_blank" rel="noopener">↓ Download Resume</a>
+          <a class="btn" href="Siddhi_Prajapati_Resume_2027.pdf" target="_blank" rel="noopener">↓ Download Resume</a>
         </div>
       </div>
       <div class="contact-links">
